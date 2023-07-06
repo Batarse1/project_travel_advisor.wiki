@@ -52,11 +52,15 @@ El proyecto contiene la siguiente estructura:
 ### `components`
 
 #### `Footer`
+
 `footer.js`: Contiene el componente de pie de página que muestra información adicional en la aplicación. Se importa React y el hook `makeStyles` de Material-UI para definir estilos personalizados. El componente `Footer` utiliza el hook `useStyles` para aplicar los estilos definidos. Se renderiza en el componente `App` para mostrar el contenido del pie de página con los estilos correspondientes.
 
-### `Header`
-El archivo `header.js` contiene el componente de encabezado que muestra el logo, el nombre de la aplicación, la barra de búsqueda y el interruptor de modo. Se importan los componentes y hooks necesarios, se definen los estilos personalizados utilizando el hook `makeStyles`, y se definen las constantes y funciones necesarias para el funcionamiento del encabezado. El componente `Header` incluye funciones para buscar información, cerrar la ventana modal y manejar los eventos de clic. Se renderiza el código JSX correspondiente para mostrar el encabezado con la estructura y los elementos necesarios.
+#### `Header`
+
+`header.js`: Contiene el componente de encabezado que muestra el logo, el nombre de la aplicación, la barra de búsqueda y el interruptor de modo. Se importan los componentes y hooks necesarios, se definen los estilos personalizados utilizando el hook `makeStyles`, y se definen las constantes y funciones necesarias para el funcionamiento del encabezado. El componente `Header` incluye funciones para buscar información, cerrar la ventana modal y manejar los eventos de clic. Se renderiza el código JSX correspondiente para mostrar el encabezado con la estructura y los elementos necesarios.
+
 `styles.css`: agrega estilos al componente Header
+
 `styles.js`: agrega estilos al componente Header
 
 ## Configuración Avanzada
