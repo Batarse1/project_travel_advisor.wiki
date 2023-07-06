@@ -51,6 +51,8 @@ El proyecto contiene la siguiente estructura:
 
 #### `components`
 
+`footer.js`: Contiene el componente de pie de página que muestra información adicional en la aplicación. Se importa React y el hook `makeStyles` de Material-UI para definir estilos personalizados. El componente `Footer` utiliza el hook `useStyles` para aplicar los estilos definidos. Se renderiza en el componente `App` para mostrar el contenido del pie de página con los estilos correspondientes.
+
 ## Configuración Avanzada
 Instrucciones adicionales para configurar el software de manera avanzada, incluyendo opciones de personalización y ajustes específicos.
 
