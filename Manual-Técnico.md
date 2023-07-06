@@ -69,11 +69,17 @@ El proyecto contiene la siguiente estructura:
 
 `styles.js`: Agrega estilos al componente List
 
-### `Map`
+#### `Map`
 
 `Map.js`: El archivo `Map.js` contiene un componente `Map` que muestra un mapa utilizando Google Maps y muestra marcadores.El componente utiliza componentes y hooks necesarios de React y Material-UI para el estilo y la funcionalidad. Se importan las bibliotecas y estilos necesarios, y se define el componente `Map` que renderiza el mapa y los marcadores correspondientes. Este componente es exportado por defecto para ser utilizado en otros componentes y aplicaciones.
 
 `styles.js`: Agrega estilos al componente Map
+
+#### `PlaceDetails`
+
+`PlaceDetails.js`: Contiene el componente `PlaceDetails` que muestra los detalles de un lugar, como su nombre, calificación, precio, ranking y premios. También muestra la dirección y el número de teléfono del lugar, si están disponibles. El componente utiliza componentes y estilos de Material-UI para la presentación visual. Además, proporciona enlaces para visitar el perfil del lugar en Trip Advisor y su sitio web. El componente `PlaceDetails` es exportado por defecto para ser utilizado en otros componentes y aplicaciones.
+
+`styles.js`: Agrega estilos al componente PlaceDetails
 
 ## Configuración Avanzada
 Instrucciones adicionales para configurar el software de manera avanzada, incluyendo opciones de personalización y ajustes específicos.
