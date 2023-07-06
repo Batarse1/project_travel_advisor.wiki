@@ -59,9 +59,15 @@ El proyecto contiene la siguiente estructura:
 
 `header.js`: Contiene el componente de encabezado que muestra el logo, el nombre de la aplicación, la barra de búsqueda y el interruptor de modo. Se importan los componentes y hooks necesarios, se definen los estilos personalizados utilizando el hook `makeStyles`, y se definen las constantes y funciones necesarias para el funcionamiento del encabezado. El componente `Header` incluye funciones para buscar información, cerrar la ventana modal y manejar los eventos de clic. Se renderiza el código JSX correspondiente para mostrar el encabezado con la estructura y los elementos necesarios.
 
-`styles.css`: agrega estilos al componente Header
+`styles.css`: Agrega estilos al componente Header
 
-`styles.js`: agrega estilos al componente Header
+`styles.js`: Agrega estilos al componente Header
+
+#### `List`
+
+`List.js`: contiene un componente funcional llamado `List` que muestra una lista de lugares y opciones de filtrado. El componente utiliza los componentes y hooks necesarios de React y Material-UI. Se define un estado para las referencias a los elementos de la lista y se aplican estilos personalizados. El componente renderiza la lista de lugares, permitiendo filtrar por tipo y calificación. Muestra indicadores de carga cuando los datos están siendo cargados. El componente `List` es exportado por defecto para ser utilizado en otros componentes y aplicaciones.
+
+`styles.js`: Agrega estilos al componente List
 
 ## Configuración Avanzada
 Instrucciones adicionales para configurar el software de manera avanzada, incluyendo opciones de personalización y ajustes específicos.
