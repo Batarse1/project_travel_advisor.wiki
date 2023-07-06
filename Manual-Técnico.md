@@ -65,10 +65,40 @@ Solución propuesta: Crear un componente para desplegar los “places” debido 
 Estado: Resuelto
 
 ## Contribuciones
-Instrucciones para que los colaboradores o usuarios puedan contribuir al proyecto, como por ejemplo, cómo realizar solicitudes de extracción o informar problemas.
+Agradecemos y alentamos las contribuciones al proyecto TripForecast. Si estás interesado en colaborar, sigue los pasos a continuación:
+
+1. Realiza un fork del repositorio TripForecast en GitHub.
+2. Crea una rama (branch) con un nombre descriptivo para tu contribución.
+3. Realiza los cambios y mejoras en tu rama local.
+4. Asegúrate de escribir pruebas unitarias adecuadas para tus modificaciones.
+5. Realiza un commit de tus cambios con un mensaje claro y descriptivo.
+6. Envía una solicitud de extracción (pull request) desde tu rama hacia la rama principal del repositorio TripForecast.
+7. Nuestro equipo revisará tu solicitud de extracción y proporcionará comentarios y sugerencias si es necesario. Trabajaremos juntos para asegurarnos de que tu contribución se integre de manera adecuada.
+8. Una vez aprobada, tu contribución se fusionará con el repositorio principal y se acreditará tu aporte en el historial de cambios.
+
+¡Gracias de antemano por tu interés en contribuir al proyecto TripForecast! Valoramos y apreciamos cualquier ayuda que puedas brindar para mejorar la aplicación.
 
 ## Licencia
-Información sobre la licencia del software y cualquier otro detalle legal relevante.
+En nuestro proyecto se ha utilizado la Licencia MIT, ya que es una licencia de software de código abierto ampliamente utilizada y reconocida. Algunos de los puntos claves de esta licencia son:
+
+* Permiso para usar, copiar, modificar y distribuir: La Licencia MIT otorga a los usuarios la libertad de utilizar, copiar, modificar y distribuir el software, tanto en su forma original como en versiones modificadas.
+
+* Sin garantía: La licencia se proporciona "tal cual", sin ninguna garantía expresa o implícita. Los usuarios utilizan el software bajo su propio riesgo, y el titular de los derechos de autor no se hace responsable de cualquier daño o reclamación derivada del uso del software.
+
+* Inclusión de derechos de autor y renuncia: Se requiere que se incluya el aviso de derechos de autor y la renuncia de responsabilidad en todas las copias del software y su documentación.
+
+* Sin restricciones adicionales: La Licencia MIT no impone restricciones adicionales a los usuarios. Permite combinar el software con otros programas bajo diferentes licencias y no exige que los programas derivados se distribuyan bajo la misma licencia.
+
+* Reconocimiento del origen: Se espera que se reconozca al autor o titular de los derechos de autor original del software, pero no se requiere que los usuarios obtengan permiso previo o se pongan en contacto con el titular de los derechos para utilizar, modificar o distribuir el software.
 
 ## Contacto
-Información de contacto para obtener soporte adicional o hacer preguntas sobre el software.
+Si tienes alguna pregunta, sugerencia, o necesitas soporte adicional, no dudes en ponerte en contacto con nosotros. Puedes comunicarte con nuestro equipo por medio de sus correos electrónicos institucionales:
+
+Correos electrónicos: 
+* Fernando Daniel González Batarsé [00014419@uca.edu.sv]
+* Carlos Enrique Guzman Espinoza [00031119@uca.edu.sv]
+* Gabriela Beatriz Solórzano Nuila [00185119@uca.edu.sv]
+* Melissa Yaneeth Guardado Espinoza [00033719@uca.edu.sv]
+* Guillermo Daniel López Henríquez [00026018@uca.edu.sv]
+
+Estamos aquí para ayudarte y responder a cualquier inquietud que puedas tener. No dudes en contactarnos en cualquier momento.
