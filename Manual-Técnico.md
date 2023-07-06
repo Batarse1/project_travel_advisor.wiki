@@ -45,13 +45,19 @@ El proyecto contiene la siguiente estructura:
 
 ### A continuación, se explicarán más a detalle lo que contiene la carpeta de `api` y `components`
 
-#### `api`
+### `api`
 
 `travelAdvisorAPI.js`: En este archivo se exporta una función `getPlacesData()` que es responsable de obtener los datos de lugares de interés dentro de un área geográfica específica utilizando la API de Travel Advisor. Toma tres parámetros: type para el tipo de lugar deseado, sw para las coordenadas de la esquina suroeste del mapa, y ne para las coordenadas de la esquina noreste del mapa. Esta función utiliza la biblioteca axios para realizar una llamada a la API de Travel Advisor al endpoint list-in-boundary, pasando los parámetros necesarios. Retorna una promesa que se resuelve con un array de objetos que representan los datos de los lugares de interés, o se rechaza con un error. En caso de error, la función devuelve un array vacío.
 
-#### `components`
+### `components`
 
+#### `Footer`
 `footer.js`: Contiene el componente de pie de página que muestra información adicional en la aplicación. Se importa React y el hook `makeStyles` de Material-UI para definir estilos personalizados. El componente `Footer` utiliza el hook `useStyles` para aplicar los estilos definidos. Se renderiza en el componente `App` para mostrar el contenido del pie de página con los estilos correspondientes.
+
+### `Header`
+El archivo `header.js` contiene el componente de encabezado que muestra el logo, el nombre de la aplicación, la barra de búsqueda y el interruptor de modo. Se importan los componentes y hooks necesarios, se definen los estilos personalizados utilizando el hook `makeStyles`, y se definen las constantes y funciones necesarias para el funcionamiento del encabezado. El componente `Header` incluye funciones para buscar información, cerrar la ventana modal y manejar los eventos de clic. Se renderiza el código JSX correspondiente para mostrar el encabezado con la estructura y los elementos necesarios.
+`styles.css`: agrega estilos al componente Header
+`styles.js`: agrega estilos al componente Header
 
 ## Configuración Avanzada
 Instrucciones adicionales para configurar el software de manera avanzada, incluyendo opciones de personalización y ajustes específicos.
