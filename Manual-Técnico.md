@@ -20,30 +20,28 @@ Para iniciar el servidor de desarrollo asegúrate de utilizar la versión 9.7.1 
 Para poder ejecutarlo debes de seguir 2 simples pasos: ejecutar `npm i && npm run start`
 
 ## Guía de Uso
-Estructura del proyecto
+## Estructura del proyecto
 
-El proyecto contiene la siguiente estructura
+El proyecto contiene la siguiente estructura:
 
-
-
-.github: Esta carpeta puede contener archivos y configuraciones relacionadas con la integración y la entrega continua (CI/CD) utilizando servicios de GitHub, como acciones y flujos de trabajo.
-node_modules: Esta carpeta es generada automáticamente por el sistema de gestión de paquetes npm o Yarn, y contiene todas las dependencias de terceros necesarias para que el proyecto funcione. Estos paquetes son descargados y almacenados localmente aquí.
-public: Esta carpeta contiene archivos estáticos que se servirán directamente al cliente, como el archivo HTML principal, imágenes y otros recursos públicos.
-src: Esta carpeta es donde se encuentra el código fuente principal de la aplicación.
-api: Aquí se pueden ubicar los archivos relacionados con la comunicación con una API externa o servicios web. Podrían incluirse definiciones de funciones o clases para realizar solicitudes y manejar las respuestas.
-components: En esta carpeta se almacenan los componentes reutilizables de la aplicación.
-App.css: Este archivo es un archivo CSS que contiene estilos específicos para el componente principal de la aplicación.
-App.js: Este archivo es el componente principal de la aplicación. Aquí se define la estructura y el comportamiento de la interfaz de usuario.
-index.js:  Este archivo es el punto de entrada de la aplicación. Es donde se vincula el componente principal (App.js) al archivo HTML principal y se inicia la aplicación.
-mapStyles.js: Este archivo podría contener estilos personalizados o configuraciones relacionadas con mapas
-.env.local: Este archivo podría ser utilizado para almacenar variables de entorno específicas de la aplicación, como claves de API o configuraciones personalizadas. El archivo .env.local se utiliza para ambientes locales de desarrollo.
-.eslintrc.js: Este archivo es utilizado para configurar las reglas de ESLint, una herramienta que ayuda a mantener un código JavaScript más consistente y libre de errores.
-.gitignore: Este archivo se utiliza para especificar los archivos y directorios que deben ser ignorados por Git, el sistema de control de versiones utilizado para el proyecto.
-LICENSE: Este archivo puede contener la licencia bajo la cual se distribuye el proyecto. Define los derechos y restricciones de uso del código.
-package-lock.json: Este archivo es generado automáticamente por npm y se utiliza para controlar las versiones exactas de las dependencias del proyecto. Asegura que todos los miembros del equipo utilicen las mismas versiones de las dependencias.
-package.json: Este archivo es el descriptor del proyecto en formato JSON. Contiene metadatos sobre el proyecto, así como las dependencias y scripts de construcción necesarios.
-README.md: Este archivo es un documento de texto en formato Markdown que proporciona información sobre el proyecto, cómo configurarlo, ejecutarlo y cualquier otra información relevante para los desarrolladores o usuarios.
-TraveForecast.jpeg: Imagen de muestra de la aplicación
+- `.github`: Esta carpeta puede contener archivos y configuraciones relacionadas con la integración y la entrega continua (CI/CD) utilizando servicios de GitHub, como acciones y flujos de trabajo.
+- `node_modules`: Esta carpeta es generada automáticamente por el sistema de gestión de paquetes npm o Yarn, y contiene todas las dependencias de terceros necesarias para que el proyecto funcione. Estos paquetes son descargados y almacenados localmente aquí.
+- `public`: Esta carpeta contiene archivos estáticos que se servirán directamente al cliente, como el archivo HTML principal, imágenes y otros recursos públicos.
+- `src`: Esta carpeta es donde se encuentra el código fuente principal de la aplicación.
+  - `api`: Aquí se pueden ubicar los archivos relacionados con la comunicación con una API externa o servicios web. Podrían incluirse definiciones de funciones o clases para realizar solicitudes y manejar las respuestas.
+  - `components`: En esta carpeta se almacenan los componentes reutilizables de la aplicación.
+  - `App.css`: Este archivo es un archivo CSS que contiene estilos específicos para el componente principal de la aplicación.
+  - `App.js`: Este archivo es el componente principal de la aplicación. Aquí se define la estructura y el comportamiento de la interfaz de usuario.
+  - `index.js`: Este archivo es el punto de entrada de la aplicación. Es donde se vincula el componente principal (`App.js`) al archivo HTML principal y se inicia la aplicación.
+  - `mapStyles.js`: Este archivo podría contener estilos personalizados o configuraciones relacionadas con mapas.
+- `.env.local`: Este archivo podría ser utilizado para almacenar variables de entorno específicas de la aplicación, como claves de API o configuraciones personalizadas. El archivo `.env.local` se utiliza para ambientes locales de desarrollo.
+- `.eslintrc.js`: Este archivo es utilizado para configurar las reglas de ESLint, una herramienta que ayuda a mantener un código JavaScript más consistente y libre de errores.
+- `.gitignore`: Este archivo se utiliza para especificar los archivos y directorios que deben ser ignorados por Git, el sistema de control de versiones utilizado para el proyecto.
+- `LICENSE`: Este archivo puede contener la licencia bajo la cual se distribuye el proyecto. Define los derechos y restricciones de uso del código.
+- `package-lock.json`: Este archivo es generado automáticamente por npm y se utiliza para controlar las versiones exactas de las dependencias del proyecto. Asegura que todos los miembros del equipo utilicen las mismas versiones de las dependencias.
+- `package.json`: Este archivo es el descriptor del proyecto en formato JSON. Contiene metadatos sobre el proyecto, así como las dependencias y scripts de construcción necesarios.
+- `README.md`: Este archivo es un documento de texto en formato Markdown que proporciona información sobre el proyecto, cómo configurarlo, ejecutarlo y cualquier otra información relevante para los desarrolladores o usuarios.
+- `TraveForecast.jpeg`: Imagen de muestra de la aplicación
 
 ## Configuración Avanzada
 Instrucciones adicionales para configurar el software de manera avanzada, incluyendo opciones de personalización y ajustes específicos.
