@@ -43,7 +43,7 @@ El proyecto contiene la siguiente estructura:
 - `README.md`: Este archivo es un documento de texto en formato Markdown que proporciona información sobre el proyecto, cómo configurarlo, ejecutarlo y cualquier otra información relevante para los desarrolladores o usuarios.
 - `TraveForecast.jpeg`: Imagen de muestra de la aplicación
 
-### A continuación, se explicarán más a detalle lo que contiene la carpeta de `api` y `components`
+A continuación, se explicarán más a detalle lo que contiene la carpeta de `api` y `components`
 
 ### `api`
 
