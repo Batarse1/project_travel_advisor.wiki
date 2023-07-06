@@ -47,6 +47,8 @@ El proyecto contiene la siguiente estructura:
 
 #### `api`
 
+`travelAdvisorAPI.js`:La función getPlacesData() en travelAdvisorAPI.js es responsable de obtener los datos de lugares de interés dentro de un área geográfica específica utilizando la API de Travel Advisor. Toma tres parámetros: type para el tipo de lugar deseado, sw para las coordenadas de la esquina suroeste del mapa, y ne para las coordenadas de la esquina noreste del mapa. Esta función utiliza la biblioteca axios para realizar una llamada a la API de Travel Advisor al endpoint list-in-boundary, pasando los parámetros necesarios. Retorna una promesa que se resuelve con un array de objetos que representan los datos de los lugares de interés, o se rechaza con un error. En caso de error, la función devuelve un array vacío.
+
 #### `components`
 
 ## Configuración Avanzada
