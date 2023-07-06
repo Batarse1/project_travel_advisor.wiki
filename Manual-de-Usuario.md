@@ -41,7 +41,8 @@ La función "Explorar clima" de TripForecast te brinda una visión completa y de
 
 ## Visualizar información del destino
 La sección "Visualizar información del destino" te brinda acceso a detalles importantes y útiles sobre el lugar de destino que has seleccionado. TripForecast te ofrece una visión detallada de información relevante, como el website de cada destino al que deseas ir o bien dirigirte a la pagina de tripadvisor oficial, y otra mucha información útil para que puedas estar bien preparado y aprovechar al máximo tu experiencia en el destino. 
-![Captura de pantalla (43)](https://github.com/Batarse1/project_travel_advisor/assets/54785419/276bf573-3786-41f4-952c-e7b09feab6fa)
+
+![descripcion](https://github.com/Batarse1/project_travel_advisor/assets/54785419/276bf573-3786-41f4-952c-e7b09feab6fa)
 
 ### Modo Nocturno
 De igual manera es de detallar que la aplicación cuenta con la función para cambiar de Tema a modo Nocturno, por si deseas tener una mejor experiencia de visualización en la aplicación. 
