@@ -20,7 +20,7 @@ Para iniciar el servidor de desarrollo asegúrate de utilizar la versión 9.7.1 
 Para poder ejecutarlo debes de seguir 2 simples pasos: ejecutar `npm i && npm run start`
 
 ## Guía de Uso
-## Estructura del proyecto
+### Estructura del proyecto
 
 El proyecto contiene la siguiente estructura:
 
